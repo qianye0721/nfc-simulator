@@ -1,0 +1,9 @@
+# 构建产物和签名，不要上传
+build-manual/
+debug.keystore
+*.idsig
+*.apk
+.gradle/
+build/
+app/build/
+local.properties
